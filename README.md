@@ -47,12 +47,12 @@ Total: **26,554** lines of code across **117** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-02 | 3 | 15 | 0 | 0 | 0 | 11 |
-| 90d | 2026-09-02 | 3 | 18 | 0 | 0 | 0 | 11 |
-| last180d | 2026-06-04 | 4 | 23 | 0 | 2 | 0 | 19 |
-| 360d | 2025-12-06 | 20 | 53 | 0 | 9 | 0 | 146 |
-| last720d | 2024-12-11 | 20 | 53 | 0 | 9 | 0 | 174 |
+| 30d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-03 | 3 | 15 | 0 | 0 | 0 | 11 |
+| 90d | 2026-09-03 | 3 | 18 | 0 | 0 | 0 | 11 |
+| last180d | 2026-06-05 | 4 | 23 | 0 | 2 | 0 | 19 |
+| 360d | 2025-12-07 | 20 | 53 | 0 | 9 | 0 | 146 |
+| last720d | 2024-12-12 | 20 | 53 | 0 | 9 | 0 | 174 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for llm-pid-tuner lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:39:51Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:35:03Z._
