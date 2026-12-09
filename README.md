@@ -14,11 +14,11 @@ x install llm-pid-tuner
 
 ## Code insight
 
-Total: **26,554** lines of code across **117** files in the top 5 languages.
+Total: **26,599** lines of code across **118** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 25,994 | 352 | 3,980 | 108 |
+| Python | 26,039 | 354 | 3,993 | 109 |
 | Json | 213 | 0 | 0 | 6 |
 | Cpp | 208 | 136 | 40 | 1 |
 | Sh | 132 | 3 | 43 | 1 |
@@ -32,27 +32,27 @@ Total: **26,554** lines of code across **117** files in the top 5 languages.
 ## Release
 
 - **Latest**: `skill-pid-tuning-v1.0.0` (2026-11-01)
-- **Last commit**: 2026-11-01
+- **Last commit**: 2026-12-09
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 924 · **Forks**: 92 · **Open issues**: 9 · **Contributors**: 5
+- **Stars**: 926 · **Forks**: 92 · **Open issues**: 9 · **Contributors**: 6
 
 ## Totals (cumulative)
 
-- **Releases**: 20 · **Merged PRs**: 53 · **Open PRs**: 1 · **Closed issues**: 9 · **Open issues**: 0 · **Commits**: 174
+- **Releases**: 20 · **Merged PRs**: 54 · **Open PRs**: 0 · **Closed issues**: 9 · **Open issues**: 0 · **Commits**: 175
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-09 | 3 | 15 | 1 | 0 | 0 | 11 |
-| 90d | 2026-09-09 | 3 | 16 | 1 | 0 | 0 | 11 |
-| last180d | 2026-06-11 | 4 | 23 | 1 | 2 | 0 | 19 |
-| 360d | 2025-12-13 | 20 | 53 | 1 | 9 | 0 | 146 |
-| last720d | 2024-12-18 | 20 | 53 | 1 | 9 | 0 | 174 |
+| 30d | 2026-11-09 | 0 | 1 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-10 | 3 | 16 | 0 | 0 | 0 | 12 |
+| 90d | 2026-09-10 | 3 | 17 | 0 | 0 | 0 | 12 |
+| last180d | 2026-06-12 | 4 | 24 | 0 | 2 | 0 | 20 |
+| 360d | 2025-12-14 | 20 | 54 | 0 | 9 | 0 | 147 |
+| last720d | 2024-12-19 | 20 | 54 | 0 | 9 | 0 | 175 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for llm-pid-tuner lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:34:15Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:38:43Z._
