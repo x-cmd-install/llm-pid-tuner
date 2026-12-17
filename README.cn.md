@@ -2,7 +2,7 @@
 
 [English version](./README.md)
 
-基于 LLM 的极简 PID 自动调参系统 (CLI 版)
+让 AI 帮你调 PID。支持实时曲线、离线仿真、串口硬件与 MATLAB/Simulink，从控制理论学习到真实项目调参。
 
 [![x-cmd/install — llm-pid-tuner Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/llm-pid-tuner.svg?lang=zh)](https://x-cmd.com/install/llm-pid-tuner)
 
@@ -14,15 +14,15 @@ x install llm-pid-tuner
 
 ## 代码洞察
 
-合计: **29,920** 行代码（覆盖前 5 种语言、共 **132** 个文件）。
+合计: **31,016** 行代码（覆盖前 5 种语言、共 **135** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 29,360 | 380 | 4,356 | 123 |
+| Python | 30,018 | 408 | 4,454 | 125 |
+| Rust | 401 | 12 | 21 | 2 |
 | Json | 213 | 0 | 0 | 6 |
 | Cpp | 208 | 136 | 40 | 1 |
 | Sh | 132 | 3 | 43 | 1 |
-| Yaml | 4 | 0 | 0 | 1 |
 
 ## 源代码
 
@@ -31,8 +31,8 @@ x install llm-pid-tuner
 
 ## 发布
 
-- **最新版本**: `skill-pid-tuning-v1.0.0` (2026-11-01)
-- **最近提交**: 2026-12-16
+- **最新版本**: `v2.7.0` (2026-12-17)
+- **最近提交**: 2026-12-17
 - **Release 含资产**: 3 个
 
 ## 流行度
@@ -41,26 +41,26 @@ x install llm-pid-tuner
 
 ## 累计统计
 
-- **发布数**: 20 · **已合并 PR**: 58 · **开放 PR**: 1 · **已关闭 issue**: 9 · **开放 issue**: 0 · **提交数**: 182
+- **发布数**: 22 · **已合并 PR**: 67 · **开放 PR**: 1 · **已关闭 issue**: 9 · **开放 issue**: 0 · **提交数**: 194
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 5 | 1 | 0 | 0 | 6 |
-| last60d | 2026-10-17 | 1 | 11 | 1 | 0 | 0 | 9 |
-| 90d | 2026-09-17 | 3 | 20 | 1 | 0 | 0 | 17 |
-| last180d | 2026-06-19 | 4 | 28 | 1 | 2 | 0 | 25 |
-| 360d | 2025-12-21 | 20 | 58 | 1 | 9 | 0 | 152 |
-| last720d | 2024-12-26 | 20 | 58 | 1 | 9 | 0 | 182 |
+| 30d | 2026-11-17 | 2 | 14 | 1 | 0 | 0 | 12 |
+| last60d | 2026-10-18 | 3 | 20 | 1 | 0 | 0 | 15 |
+| 90d | 2026-09-18 | 5 | 29 | 1 | 0 | 0 | 23 |
+| last180d | 2026-06-20 | 6 | 37 | 1 | 2 | 0 | 31 |
+| 360d | 2025-12-22 | 22 | 67 | 1 | 9 | 0 | 158 |
+| last720d | 2024-12-27 | 22 | 67 | 1 | 9 | 0 | 194 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [desktop-preview.png](https://github.com/KINGSTON-115/llm-pid-tuner/releases/download/v2.5.0/desktop-preview.png) | 167.4 KiB | `other` |
-| [llm-pid-tuner-v2.5.0-windows-x64.zip](https://github.com/KINGSTON-115/llm-pid-tuner/releases/download/v2.5.0/llm-pid-tuner-v2.5.0-windows-x64.zip) | 67.0 MiB | `native/win/x64` |
-| [SHA256SUMS.txt](https://github.com/KINGSTON-115/llm-pid-tuner/releases/download/v2.5.0/SHA256SUMS.txt) | 104 B | `other` |
+| [desktop-preview.png](https://github.com/KINGSTON-115/llm-pid-tuner/releases/download/v2.7.0/desktop-preview.png) | 125.2 KiB | `other` |
+| [llm-pid-tuner-v2.7.0-windows-x64.zip](https://github.com/KINGSTON-115/llm-pid-tuner/releases/download/v2.7.0/llm-pid-tuner-v2.7.0-windows-x64.zip) | 63.8 MiB | `native/win/x64` |
+| [SHA256SUMS.txt](https://github.com/KINGSTON-115/llm-pid-tuner/releases/download/v2.7.0/SHA256SUMS.txt) | 103 B | `other` |
 
 ## 改进这些数据
 
@@ -71,4 +71,4 @@ llm-pid-tuner 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/ins
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261216.yml` · 2026-12-16T14:36:55Z._
+_数据快照: `data/card/261217.yml` · 2026-12-17T08:50:33Z._
