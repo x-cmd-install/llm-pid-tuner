@@ -37,7 +37,7 @@ Total: **31,016** lines of code across **135** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 927 · **Forks**: 93 · **Open issues**: 9 · **Contributors**: 6
+- **Stars**: 929 · **Forks**: 93 · **Open issues**: 9 · **Contributors**: 6
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **31,016** lines of code across **135** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 2 | 14 | 1 | 0 | 0 | 12 |
-| last60d | 2026-10-19 | 3 | 20 | 1 | 0 | 0 | 15 |
-| 90d | 2026-09-19 | 5 | 29 | 1 | 0 | 0 | 23 |
-| last180d | 2026-06-21 | 6 | 37 | 1 | 2 | 0 | 31 |
-| 360d | 2025-12-23 | 22 | 67 | 1 | 9 | 0 | 158 |
-| last720d | 2024-12-28 | 22 | 67 | 1 | 9 | 0 | 194 |
+| 30d | 2026-11-19 | 2 | 14 | 1 | 0 | 0 | 12 |
+| last60d | 2026-10-20 | 3 | 20 | 1 | 0 | 0 | 15 |
+| 90d | 2026-09-20 | 5 | 29 | 1 | 0 | 0 | 23 |
+| last180d | 2026-06-22 | 6 | 37 | 1 | 2 | 0 | 31 |
+| 360d | 2025-12-24 | 22 | 67 | 1 | 9 | 0 | 158 |
+| last720d | 2024-12-29 | 22 | 67 | 1 | 9 | 0 | 194 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for llm-pid-tuner lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:31:40Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:23:01Z._
