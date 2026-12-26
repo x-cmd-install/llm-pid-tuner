@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 66933155,
       "digest": "sha256:f51d43ec3609d68998e9d50df47f32aa88cfd73eec7e2d2849ab3034b0f3047f",
-      "download_count": 31,
+      "download_count": 36,
       "created_at": "2026-12-17T07:52:30Z",
       "updated_at": "2026-12-17T07:53:14Z",
       "browser_download_url": "https://github.com/KINGSTON-115/llm-pid-tuner/releases/download/v2.7.0/llm-pid-tuner-v2.7.0-windows-x64.zip"
